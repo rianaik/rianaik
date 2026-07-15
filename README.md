@@ -1,12 +1,26 @@
-- 👋 Hi, I’m @rianaik
-- 👀 I’m interested in Automation. I have worked with GitLab, Selenium, Java(my "not-so arch-nemesis" :wink:), RestAssured, Playwright, JavaScript(basics) and Appium to automate the testing.
-- 🌱 I’m currently sharpening my skills of scripting and writing more precise and refined tests.
-- I love trying out different tools for the testing purpose and for fun.
-- Checkout my **blog** where I have shared my technical journey. [medium/@rianaik](https://medium.com/@rianaik)
+# 👋 Hi, I’m Ria Naik
 
-- 📫 **How to reach me:** My [LinkedIn/rianaik](https://www.linkedin.com/in/ria-naik/) or my **maild id**: shinderia2@gmail.com
+I’m a Co-Founder at [DyvenTech](https://dyven.tech), working across product strategy, UI/UX, quality, storytelling, and product marketing.
 
-<!---
-rianaik/rianaik is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I help turn complex ideas into clear, useful, and reliable digital products.
+
+## Building
+
+- [KeikoAI](https://keiko.today/) — an AI wellness companion for reflection and emotional clarity
+- [DamnGoal](https://damngoal.app/) — a flexible goal, habit, and daily planning app designed for real life
+- [Studio by DyvenTech](https://studio.dyven.tech/) — product strategy, design, engineering, and AI development
+- [MicroWins](https://microwins.dyven.tech/) — a simple way to notice and celebrate small progress
+
+## Background
+
+I spent 7+ years in QA automation, working with Playwright, Selenium, Appium, RestAssured, Java, JavaScript, APIs, CI/CD pipelines, performance testing, and security testing.
+
+That experience now helps me approach products with equal attention to user experience, edge cases, reliability, and launch quality.
+
+## Interested in
+
+Product strategy · UI/UX · Human-first AI · Product storytelling · Test automation
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ria-naik/) · [DyvenTech](https://dyven.tech/) · ria@dyven.tech
