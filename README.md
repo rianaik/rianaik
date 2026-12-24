@@ -4,9 +4,9 @@
 
 > **Open to work:** I'm looking for my next role in QA automation and quality engineering. [Email me](mailto:shinderia2@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/ria-naik/).
 
-A product can pass every test and still fail its users. I've built test automation frameworks from scratch and led QA teams, and building my own products has changed how I approach quality.
+As AI agents accelerate software development, the challenge is no longer just testing software, but keeping quality at pace with change. I've built automation frameworks from scratch, led QA teams, and launched my own products, so I bring both an engineering and a product mindset to quality.
 
-I'm currently exploring agentic AI in CI/CD pipelines: triaging failures, telling flaky tests from real regressions, investigating root causes, and recommending fixes.
+I'm exploring how agentic AI can move quality engineering beyond traditional automation: intelligent failure analysis, regression detection, root cause investigation, and faster feedback loops. My goal is to help teams ship faster without compromising reliability or user trust.
 
 ## Experience
 
@@ -29,7 +29,6 @@ I'm currently exploring agentic AI in CI/CD pipelines: triaging failures, tellin
 ## Code samples
 
 - [playwright-tests-js](https://github.com/rianaik/playwright-tests-js): Playwright UI tests in JavaScript, with a GitHub Actions workflow
-- [demotesting](https://github.com/rianaik/demotesting): API and UI tests in Java with REST Assured, Selenium and TestNG
 - [loadTesting](https://github.com/rianaik/loadTesting): k6 load tests generated from HAR files and Postman collections, with write-ups on [HAR](https://medium.com/@rianaik/using-k6-and-har-to-automate-load-testing-a62077bf872f) and [Postman](https://medium.com/@rianaik/using-postman-with-k6-6cb4c5852990)
 
 ## Products
@@ -40,4 +39,4 @@ I'm currently exploring agentic AI in CI/CD pipelines: triaging failures, tellin
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ria-naik/) · [Email](mailto:shinderia2@gmail.com) · [Medium](https://medium.com/@rianaik) · [YouTube](https://www.youtube.com/@heydivein)
+[Website](https://rianaik.github.io/rianaik/) · [LinkedIn](https://www.linkedin.com/in/ria-naik/) · [Email](mailto:shinderia2@gmail.com) · [Medium](https://medium.com/@rianaik) · [YouTube](https://www.youtube.com/@heydivein)

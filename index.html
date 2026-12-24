@@ -1,132 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <title>Ria's Personal site 😈 </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ria Naik | QA Automation Lead &amp; Product Builder</title>
+  <meta name="description" content="Ria Naik is a QA automation lead and product builder, open to QA automation and quality engineering roles.">
+  <style>
+    :root { color-scheme: light dark; --bg: #fff; --text: #1d2730; --muted: #57656f; --accent: #2f5d84; --line: #d5dde3; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #141a1f; --text: #e6ebef; --muted: #a3b0ba; --accent: #8dbce3; --line: #33404a; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 "Open Sans", "Segoe UI", system-ui, sans-serif; }
+    main, footer { max-width: 54rem; margin: 0 auto; padding: 0 1.5rem; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    header { display: flex; gap: 2rem; align-items: center; padding: 4rem 0 2rem; }
+    header img { width: 8.5rem; height: 8.5rem; border-radius: 50%; flex: none; }
+    h1 { font-size: 2.5rem; line-height: 1.15; margin: 0; color: var(--accent); }
+    .role { font-size: 1.25rem; margin: .35rem 0 .75rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; }
+    .intro { max-width: 42rem; }
+    h2 { font-size: 1.35rem; color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: .3rem; margin: 3rem 0 1.5rem; }
+    article { display: grid; grid-template-columns: 11rem 1fr; gap: 0 1.5rem; margin-bottom: 1.75rem; }
+    h3 { font-size: 1.08rem; margin: 0; }
+    .when, .org { color: var(--muted); margin: 0; }
+    ul { margin: .5rem 0 0; padding-left: 1.15rem; }
+    li { margin-bottom: .3rem; }
+    dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.25rem 2rem; margin: 0; }
+    dt { font-weight: 700; }
+    dd { margin: 0; }
+    footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--muted); }
+    @media (max-width: 38rem) {
+      header { flex-direction: column; align-items: flex-start; gap: 1.25rem; padding-top: 2.5rem; }
+      article { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
-
 <body>
-    <table cellspacing="20">
-        <tr>
-            <td><img src="images/Ria.png" , alt="Ria Naik Profile Picture linkedin"></td>
-            <td>
-                <h1> Ria Naik </h1>
-                <p><em>Lead QA Engineer @<a href="https://www.airtory.com">Airtory </em><br>
-                    <em><a href="https://www.sicsr.ac.in/"> Symbiosis International University</a></em>
-                </p>
-                <p>
-                <h4>
-                    <p>I am a <em>self learner</em> who loves constantly learning new things and trying new technologies
-                        to stay
-                        ahead,
-                        <em>Thrive under pressure and a good communicator</em>.
-                        <br>
-                        Currently a <em>Lead QA Automation Engineer</em> which involves creating Infrastructure form
-                        scratch for the
-                        tests to run
-                        daily on a specific time on CI/CD pipeline which includes tests that are based on
-                        <br><strong>Selenium,
-                            TestNG using JAVA</strong>.
-                        <br>
-                        API tests validated by REST Assured. Managing team of Manual testers as well as Automation
-                        testers to
-                        provide
-                        flawless product on time.
-                        <br>
-                        I have experience of 3+ years on Automation testing and Security automation testing using Zap,
-                        Burpsuite.
-                        <br>
-                        Have worked with technologies such as <strong>POSTMAN, Cucumber, K6. Hands-on with GitLab,
-                            Docker,
-                            ShellScripting, GoogleAdManager, Jira</strong>.
-                    </p>
-                </h4>
-                </p>
-            </td>
-        </tr>
-    </table>
+  <main>
+    <header>
+      <img src="images/Ria.png" alt="Portrait of Ria Naik" width="283" height="283">
+      <div>
+        <h1>Ria Naik</h1>
+        <p class="role">QA Automation Lead &amp; Product Builder</p>
+        <p class="links">
+          <a href="mailto:shinderia2@gmail.com">shinderia2@gmail.com</a>
+          <a href="https://www.linkedin.com/in/ria-naik/">LinkedIn</a>
+          <a href="https://github.com/rianaik">GitHub</a>
+          <a href="https://medium.com/@rianaik">Medium</a>
+        </p>
+      </div>
+    </header>
 
+    <div class="intro">
+      <p><strong>I'm open to QA automation and quality engineering roles.</strong> Based in India, working remotely.</p>
+      <p>As AI agents accelerate software development, the challenge is no longer just testing software, but keeping quality at pace with change. Having built automation frameworks from scratch, led QA teams, and launched my own products, I bring both an engineering and a product mindset to quality.</p>
+      <p>I am exploring how agentic AI can move quality engineering beyond traditional automation towards intelligent failure analysis, regression detection, root cause investigation, and faster feedback loops. My goal is to help teams ship faster without compromising reliability or user trust.</p>
+    </div>
 
-    <hr>
-    <h3>Books I am reading</h3>
-    <ul>
-        <li>
-            mindset by Dr. Carol S. Dweck
-        </li>
-        <li>Masala Lab by Krish Ashok</li>
-        <li>Ikigai by Héctor García and Francesc Miralles</li>
-    </ul>
+    <section>
+      <h2>Experience</h2>
+      <article>
+        <p class="when">Nov 2025 – Present</p>
+        <div>
+          <h3>Co-founder</h3>
+          <p class="org">DyvenTech LLP</p>
+          <ul>
+            <li>Co-founded a product development studio, working across discovery, design and delivery of web and mobile products.</li>
+            <li>Research markets, competing products and user needs to shape feature decisions, positioning and user journeys.</li>
+            <li>Co-built and launched <a href="https://keviq.app/">Keviq</a>, a private notes app for capturing and reviewing thoughts between therapy sessions, on iOS and Android.</li>
+            <li>Contribute to product strategy and design for <a href="https://keiko.today/">KeikoAI</a> and <a href="https://studio.dyven.tech/">Studio by DyvenTech</a>.</li>
+            <li>Drive content strategy, storytelling and video creation for <a href="https://www.youtube.com/@heydivein">YouTube</a>.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">May 2024 – Nov 2025</p>
+        <div>
+          <h3>QA Automation Engineering Lead</h3>
+          <p class="org">Trumio Inc.</p>
+          <ul>
+            <li>Established end-to-end QA practices and built a Playwright automation framework from scratch.</li>
+            <li>Led and mentored QA engineers, coordinated release cycles and guided quality checks.</li>
+            <li>Automated API and end-to-end scenarios and integrated them into CI/CD workflows.</li>
+            <li>Tested AI-powered product features and oversaw regression and security testing for release readiness.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">Oct 2023 – Apr 2024</p>
+        <div>
+          <h3>Senior QA Automation Engineer</h3>
+          <p class="org">ShipFinex</p>
+          <ul>
+            <li>Designed and implemented test automation architecture from the ground up using Playwright and JavaScript.</li>
+            <li>Built API automation suites that run in CI/CD after deployments to QA.</li>
+            <li>Conducted load testing with Postman and automated penetration testing with OWASP ZAP.</li>
+            <li>Took part in product design discussions, reported defects in Jira and tracked them to resolution.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">Jul 2022 – Feb 2023</p>
+        <div>
+          <h3>Lead QA Engineer</h3>
+          <p class="org">Airtory</p>
+          <ul>
+            <li>Automated regression testing with Selenium WebDriver and TestNG, integrated into CI/CD pipelines.</li>
+            <li>Led a team of three and mentored junior engineers to support feature delivery.</li>
+            <li>Created automation summaries and status reports to communicate testing progress.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">2019 – 2022</p>
+        <div>
+          <h3>QA Automation Engineer</h3>
+          <p class="org">Appivo</p>
+          <ul>
+            <li>Owned QA as the sole QA engineer, covering functional, regression, API, mobile, security and performance testing.</li>
+            <li>Automated web, API and mobile testing using Selenium, Appium, REST Assured and Java.</li>
+            <li>Used AWS Device Farm for automated Android and iOS testing, with scripts integrated into CI/CD workflows.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
 
-    <hr>
-    <h3>Work Experience</h3>
-    <table cellspacing="10">
-        <thead>
-            <tr>
-                <th>Dates</th>
-                <th>Work</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td> 2019-2022</td>
-                <td> QA Engineer at Appivo</td>
-            </tr>
-            <tr>
-                <td> 2022-current</td>
-                <td>Lead QA Engineer at Airtory</td>
-            </tr>
-        </tbody>
-    </table>
+    <section>
+      <h2>Skills</h2>
+      <dl>
+      <div><dt>Automation and programming</dt><dd>Playwright, Selenium WebDriver, TestNG, Appium, JavaScript, Java</dd></div>
+      <div><dt>API, performance and security</dt><dd>REST Assured, Postman, k6, OWASP ZAP, Burp Suite</dd></div>
+      <div><dt>Quality engineering</dt><dd>Test strategy, framework design, E2E testing, AI feature testing, regression, cross-browser and mobile testing, release management</dd></div>
+      <div><dt>Delivery and tooling</dt><dd>CI/CD, GitHub, GitLab, AWS Device Farm, Jira</dd></div>
+      <div><dt>Product development</dt><dd>Product discovery, market research, competitive analysis, UX design, feature definition, user journeys, launches, content strategy, video creation</dd></div>
+      <div><dt>Current AI focus</dt><dd>Agentic AI workflows, test failure triage, flaky test diagnosis and remediation</dd></div>
+      </dl>
+    </section>
 
-    <hr>
-    <h3>Skills 🌟</h3>
-    <table>
-        <tr>
-            <td>
-                <table cellspacing="10">
-                    <tr>
-                        <td>JAVA</td>
-                        <td>🌟🌟🌟🌟</td>
-                    </tr>
-                    <tr>
-                        <td>Selenium</td>
-                        <td>🌟🌟🌟🌟🌟</td>
-                    </tr>
-                    <tr>
-                        <td>API testing</td>
-                        <td>🌟🌟🌟🌟🌟</td>
-                    </tr>
-                   
-                </table>
-            </td>
-            <td>
-                <table cellspacing="10">
-                    <tr>
-                        <td>TestNG</td>
-                        <td>🌟🌟🌟</td>
-                    </tr>
-                    <tr>
-                        <td>POSTMAN</td>
-                        <td>🌟🌟🌟</td>
-                    </tr>
-                    <tr>
-                        <td>Scripting</td>
-                        <td>🌟🌟🌟</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
-     
-    <hr>
-    <a href="hobbies.html">
-        <h3> My hobbies</h3>
-    </a>
-    <a href="contactme.html">
-        <h3> Contact me</h3>
-    </a>
+    <section>
+      <h2>Education</h2>
+      <article>
+        <p class="when">2016 – 2018</p>
+        <div><h3>M.Sc. Computer Applications</h3><p class="org">Symbiosis Institute of Computer Studies and Research, Pune</p></div>
+      </article>
+      <article>
+        <p class="when">2011 – 2014</p>
+        <div><h3>Bachelor of Computer Applications (BCA)</h3><p class="org">Veer Narmad South Gujarat University, Surat</p></div>
+      </article>
+    </section>
+  </main>
+  <footer>Speaks English, Gujarati, Hindi and Marathi. Away from work: <a href="hobbies.html">hobbies</a>.</footer>
 </body>
-
 </html>
